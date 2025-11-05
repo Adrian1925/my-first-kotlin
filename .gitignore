@@ -1,0 +1,36 @@
+# === Android Studio & IntelliJ IDEA ===
+*.iml
+.idea/
+.DS_Store
+
+# === Gradle ===
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# === Local configuration (jangan pernah di-push) ===
+local.properties
+/local.properties
+
+# === Native build outputs ===
+.cxx/
+.externalNativeBuild/
+
+# === Android build captures ===
+captures/
+
+# === IDEA specific cache and settings ===
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# === macOS files ===
+.DS_Store
+
+# === Log files ===
+*.log
+
+gradle.properties
